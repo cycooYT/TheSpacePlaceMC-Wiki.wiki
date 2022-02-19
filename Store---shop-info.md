@@ -1,0 +1,1 @@
+`Many people have been asking about the shop feature on our server. To use the shop, type /shop into the chat to start.`
